@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>历史教研工作台</title>
+  <!-- PWA 基础配置 -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2c3e50">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, sans-serif;
+    }
+    body {
+      background: #f4f6f8;
+      padding: 32px 16px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 32px;
+      font-size: 22px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px 12px;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 2px 8px #00000015;
+      color: #2c3e50;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .card:active {
+      background: #edf2f7;
+    }
+    .tip {
+      margin-top: 30px;
+      color: #666;
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>历史教研工作台</h1>
+  <div class="grid">
+    <a class="card" href="【替换成教材图像台账链接】">教材图像台账</a>
+    <a class="card" href="【替换成史料库链接】">史料库</a>
+    <a class="card" href="【替换成命题素材池链接】">命题素材池</a>
+    <a class="card" href="weixin://">微信读书 App</a>
+    <a class="card" href="【替换阅读摘抄台账链接】">阅读摘抄台账</a>
+    <a class="card" href="https://archive.org">Internet Archive</a>
+    <a class="card" href="https://www.hathitrust.org">HathiTrust</a>
+    <a class="card" href="【替换待核查清单链接】">待核查清单</a>
+  </div>
+  <div class="tip">
+    桌面安装：浏览器菜单 → 添加到主屏幕 / 安装应用
+  </div>
+</body>
+</html>
